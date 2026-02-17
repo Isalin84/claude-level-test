@@ -154,6 +154,18 @@ export const sections = [
       },
       {
         id: 'q12',
+        type: 'radio',
+        required: true,
+        text: 'Вы слышали про Agent Skills в Claude?',
+        options: [
+          { value: 0, label: 'Нет, не знаю что это' },
+          { value: 2, label: 'Слышал, но не понимаю как это работает' },
+          { value: 5, label: 'Использую готовые Skills (docx, pptx, xlsx, pdf)' },
+          { value: 8, label: 'Создал свои кастомные Skills для работы' },
+        ],
+      },
+      {
+        id: 'q13',
         type: 'checkbox',
         required: false,
         text: 'Вы когда-нибудь использовали Claude для: (отметьте всё)',
@@ -172,7 +184,7 @@ export const sections = [
     title: 'Блок 5: Практические кейсы',
     questions: [
       {
-        id: 'q13',
+        id: 'q14',
         type: 'checkbox',
         required: false,
         text: 'Какие задачи вы решали с помощью ИИ? (отметьте всё)',
@@ -187,7 +199,7 @@ export const sections = [
         ],
       },
       {
-        id: 'q14',
+        id: 'q15',
         type: 'checkbox',
         required: false,
         text: 'Сможете ли вы сейчас (без подсказок): (отметьте всё)',
@@ -206,7 +218,7 @@ export const sections = [
     title: 'Блок 6: Готовность к обучению',
     questions: [
       {
-        id: 'q15',
+        id: 'q16',
         type: 'radio',
         required: true,
         text: 'Ваш уровень технической подготовки:',
@@ -220,7 +232,7 @@ export const sections = [
   },
 ];
 
-export const REQUIRED_QUESTIONS = ['q1', 'q2', 'q3', 'q4', 'q5', 'q7', 'q8', 'q10', 'q11', 'q15'];
+export const REQUIRED_QUESTIONS = ['q1', 'q2', 'q3', 'q4', 'q5', 'q7', 'q8', 'q10', 'q11', 'q12', 'q16'];
 
 export function getResult(score) {
   if (score <= 30) {
